@@ -1,0 +1,2 @@
+# Apply patched EDID when Verbatim15 4K is connected (DRM hotplug on card1)
+ACTION=="change", SUBSYSTEM=="drm", KERNEL=="card1", RUN+="/usr/local/bin/verbatim15-edid-override.sh"
